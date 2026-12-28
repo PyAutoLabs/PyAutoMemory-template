@@ -9,14 +9,14 @@ bibliographies. (The organs and boundaries are defined once in
 
 Memory is **pull-only, on demand** — no agent queries it automatically. Consult
 it when the work is scientific or a plan names a domain (lensing, SMBH,
-CTI/Euclid, inference methods, galaxy evolution); skip it entirely for
+CTI/Euclid, inference methods, galaxy evolution, data reduction); skip it entirely for
 packaging, tooling, and workflow tasks.
 
 When you do read:
 
 1. **Index first.** Start at [`index.md`](index.md), then the relevant
    sub-wiki's own `index.md` (`wiki/lensing/`, `wiki/smbh/`, `wiki/cti/`,
-   `wiki/methods/`, `wiki/galaxies/`).
+   `wiki/methods/`, `wiki/galaxies/`, `wiki/reduction/`).
 2. **Then at most 2–3 pages.** Read only the concept/entity/source pages the
    index points you to. **Never bulk-load a sub-wiki.**
 3. **Do not couple to the internal layout** — reach pages through the indexes,
@@ -61,6 +61,10 @@ human confirms once, and the chosen papers are filed in one PR.
   here, not duplicate counts, per-search statuses, timing tables or pending work.
   Route by information type, not permanence. Before removing an existing summary,
   verify a merged, reachable destination preserves its evidence and provenance.
+- **Consolidation is a software process** (PyAutoBrain
+  `docs/concepts/consolidation.md`). It may read every wiki, but only suggests
+  changes to `wiki/methods/`, and a human accepts each one. It does not maintain
+  the scientific wikis.
 - **Workflow state, health, execution** — Mind / Heart / Build respectively.
 
 ## Scope: personal research material, out of scope for user-facing repos
